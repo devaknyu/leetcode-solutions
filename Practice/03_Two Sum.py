@@ -34,7 +34,6 @@ class Solution:
             else:
                 seen[num] = i
         return
-
 # Example usage
 if __name__ == "__main__":
     sol = Solution()
